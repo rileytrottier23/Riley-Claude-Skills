@@ -36,7 +36,6 @@ phrase in the last column and Claude loads the matching one.
 | Decide whether an AI product idea deserves investment | `recommendation-canvas`† · PM | 🧭 Guides it | "Is this AI feature worth building?" · "Compare these AI options" |
 | Assess whether your team is AI-first or AI-shaped | `ai-shaped-readiness-advisor`† · PM | 🧭 Guides it | "How AI-mature is my team?" · "Which AI capability do we build next?" |
 | Fix an AI workflow that feels bloated, brittle, or hard to steer | `context-engineering-advisor`† · PM | 🧭 Guides it | "This prompt keeps getting longer" · "Why is this agent hard to steer?" |
-| Diagnose SaaS metrics, critique a PRD, plan PLG growth, PM career moves | `product-manager-skills`† · PM | 🧭 Guides it | "Critique this PRD" · "Why is our NRR dropping?" · "PLG strategy for…" |
 | **Discovery & validation** | | | |
 | Run a discovery cycle from hypothesis to validated solution | `discovery-process`† · PM | 🧭 Guides it | "Validate this before we build" · "Activation dropped — find out why" |
 | Uncover customer jobs, pains, and gains | `jobs-to-be-done`† · PM | 🧭 Guides it | "What job are customers hiring us for?" · "JTBD for this segment" |
