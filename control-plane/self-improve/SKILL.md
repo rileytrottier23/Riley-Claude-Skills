@@ -1,6 +1,6 @@
 ---
 name: self-improve
-description: Capture a durable lesson from this session — a mistake Riley corrected, a preference he stated, a non-obvious fact about a tool or workflow, or a technique that worked — and route it to the right place so Claude doesn't relearn it next time. Global truths go in Riley's account-wide `~/.claude/CLAUDE.md`; recurring domain patterns get promoted into a real skill (handed to `publish-skill-to-github` / skill-creator); one-off, project-specific facts are left alone. Use whenever Riley says "remember this," "don't make that mistake again," "note that for next time," "learn from this," or "add that to memory" — and proactively at the end of a session where Claude was corrected, guessed wrong about a preference, or found a non-obvious workaround worth keeping. Also covers the periodic tidy-up: "review my global learnings," "prune old learnings," "clean up my CLAUDE.md."
+description: "Claude Code only: capture a durable lesson from a Claude Code session (a mistake Riley corrected, a preference, a non-obvious tool fact, a technique that worked) and route it to ~/.claude/CLAUDE.md, a project CLAUDE.md, or a new skill. Use when Riley says \"remember this\", \"don't make that mistake again\" or \"learn from this\" in Claude Code, or for \"review/prune my global learnings\". Do not use in the Claude app: there, the app's built-in memory handles \"remember this\", and CLAUDE.md is never read."
 ---
 
 # Self-improve, globally
@@ -81,6 +81,7 @@ Rules for anything Riley has to run:
 - **One line, for the right OS.** Riley's laptop runs Windows, so default to PowerShell. Never give bash to a Windows machine.
 - **No slash commands as setup steps.** `/plugin` and similar don't work in cloud or desktop-app sessions. Plugins auto-update via `autoUpdatesChannel: latest` in the settings baseline.
 - **Check before asking Riley to install a skill.** A skill listed as `anthropic-skills:<name>` in your available skills is already on the account and loads everywhere. Say so instead of prescribing an install.
+- **Claude app sessions:** don't run this skill there. The app's built-in memory handles "remember this"; at most, offer to add the lesson to CLAUDE.md the next time Riley is in Claude Code.
 - **Know the reach.** `~/.claude/CLAUDE.md` only affects local Claude Code sessions. Cloud sessions and the Claude app don't read it; for those, say so rather than implying the lesson applies there.
 
 **Never write:** secrets, tokens, client/company names, proprietary business
