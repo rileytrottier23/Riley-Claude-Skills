@@ -2,6 +2,9 @@
 
 Newest first.
 
+- 2026-12-07 — Weekly tidy. No mismatches or duplicates found. riley-coding-skills: `antislop` re-synced to
+  upstream v4.1.0 and Anthropic `claude-api` to c82f95b. 15 / 27 / 19 skills.
+
 - 2026-11-30 — `self-improve` synced from the saved account copy (updated 2026-11-25): it is now Claude Code
   only, and in the Claude app it leaves "remember this" to the app's built-in memory.
 
