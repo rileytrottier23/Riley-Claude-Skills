@@ -2,6 +2,10 @@
 
 Newest first.
 
+- 2026-12-14 — Weekly tidy. No mismatches or duplicates found. riley-pm-skills: Dean Peters `roadmap-planning`
+  re-synced to v0.87. riley-coding-skills: `superpowers` re-synced to v7.1.0 (narrowed `using-superpowers`
+  description kept), `antislop` to v4.1.1, `windows-agent-shell` to 50b2873. 15 / 27 / 19 skills.
+
 - 2026-12-07 — Weekly tidy. No mismatches or duplicates found. riley-coding-skills: `antislop` re-synced to
   upstream v4.1.0 and Anthropic `claude-api` to c82f95b. 15 / 27 / 19 skills.
 
