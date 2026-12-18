@@ -2,6 +2,10 @@
 
 Newest first.
 
+- 2026-12-18 — Retired six skills that never loaded since usage logging began: `competitive-research-report` and
+  `stakeholder-deck-builder` (riley-pm-skills), `canadian-financial-modeler`, `chess-coach`, `french-tutor` and
+  `reflection-partner` (riley-thinking-skills). `SKILLS.md`, README counts and marketplace descriptions updated. 13 / 27 / 15 skills.
+
 - 2026-12-14 — Weekly tidy. No mismatches or duplicates found. riley-pm-skills: Dean Peters `roadmap-planning`
   re-synced to v0.87. riley-coding-skills: `superpowers` re-synced to v7.1.0 (narrowed `using-superpowers`
   description kept), `antislop` to v4.1.1, `windows-agent-shell` to 50b2873. 15 / 27 / 19 skills.

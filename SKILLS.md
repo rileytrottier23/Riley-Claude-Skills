@@ -8,11 +8,11 @@ phrase in the last column and Claude loads the matching one.
 
 | Kind | What happens when it fires | Examples |
 |---|---|---|
-| 🛠️ **Makes it** | Produces the deliverable itself: a PRD, a deck, a report, a spec, an artifact | `prd-spec-writer`, `stakeholder-deck-builder`, `competitive-research-report`, `pol-probe` |
+| 🛠️ **Makes it** | Produces the deliverable itself: a PRD, a deck, a report, a spec, an artifact | `prd-spec-writer`, `pol-probe`, `company-research`, `diagram-design` |
 | 🧭 **Guides it** | Walks you through a process step by step and drafts the pieces along the way | `discovery-process`, `roadmap-planning`, `writing-plans`, `test-driven-development` |
 | 🔍 **Checks it** | Reviews something that already exists and reports gaps, risks, or slop | `checker-agent`, `avoid-ai-writing`, `requesting-code-review`, `antislop` |
-| 🤔 **Questions you** | Asks you the hard questions instead of giving an answer | `decision-partner`, `decision-review`, `reflection-partner`, `practice-partner` |
-| 🎓 **Coaches you** | Teaches a skill over time and adapts to your level | `chess-coach`, `french-tutor`, `canadian-financial-modeler` |
+| 🤔 **Questions you** | Asks you the hard questions instead of giving an answer | `decision-partner`, `decision-review`, `practice-partner` |
+| 🎓 **Coaches you** | Teaches a skill over time and adapts to your level | `claude-academy-guide`, `claude-api` |
 | ⚙️ **Runs the setup** | Maintains the skills library, settings, routines, and memory | `publish-skill-to-github`, `backup-claude-setup`, `self-improve`, `riley-context` |
 
 **Where each skill lives:** **Hub** = this repo · **PM** = [riley-pm-skills](https://github.com/rileytrottier23/riley-pm-skills) · **Coding** = [riley-coding-skills](https://github.com/rileytrottier23/riley-coding-skills) · **Thinking** = [riley-thinking-skills](https://github.com/rileytrottier23/riley-thinking-skills) · **Account** = kept in the Claude account only, on purpose, because it holds personal details that don't belong in a public repo · **Private** = kept in a private repo because it's specific to my day job. A † after the name marks a vendored skill (someone else's work, pinned upstream).
@@ -42,9 +42,7 @@ phrase in the last column and Claude loads the matching one.
 | Pick the cheapest validation method for a risky idea | `pol-probe-advisor`† · PM | 🧭 Guides it | "Which PoL probe should I run?" · "How do I test demand cheaply?" |
 | Define a disposable Proof of Life probe | `pol-probe`† · PM | 🛠️ Makes it | "Write a PoL probe for this pricing hypothesis" |
 | **Research & comms** | | | |
-| Competitive, market, or technology landscape report | `competitive-research-report` · PM | 🛠️ Makes it | "Who are the players in X?" · "Build vs. buy for…" · "Deep dive on MCP" |
 | Research brief on one company (strategy, execs, org) | `company-research`† · PM | 🛠️ Makes it | "Brief me on Company X before the meeting" · "Prep me for this interview" |
-| Build an exec deck, briefing, or QBR | `stakeholder-deck-builder` · PM | 🛠️ Makes it | "Put together slides for leadership" · "QBR deck for…" |
 | Write a status report, leadership update, FAQ, or incident report | `internal-comms`† · Thinking | 🛠️ Makes it | "Write the weekly update" · "Draft the incident report" |
 | **Writing quality** | | | |
 | Tighten any prose with Strunk's rules | `writing-clearly-and-concisely`† · Thinking | 🔍 Checks it | "Make this clearer" · "Tighten this up" |
@@ -56,12 +54,7 @@ phrase in the last column and Claude loads the matching one.
 | **Decisions & reflection** | | | |
 | Pressure-test a decision you're facing | `decision-partner` · Thinking | 🤔 Questions you | "Should I…?" · "I'm torn between…" · "Thinking about taking the offer" |
 | Look back at a past decision: reasoning vs. luck | `decision-review` · Thinking | 🤔 Questions you | "That didn't work out" · "Was that the right call?" · "Quarterly decision review" |
-| Weekly, monthly, or annual reflection | `reflection-partner` · Thinking | 🤔 Questions you | "Weekly review" · "I feel scattered" · "Am I working on the right things?" |
 | Turn "I want to get better at X" into a practice plan | `practice-partner` · Thinking | 🤔 Questions you | "I've plateaued at…" · "I want to get better at presenting" |
-| **Personal life** | | | |
-| Canadian mortgages, TFSA/RRSP/FHSA, RSU tax, rental property | `canadian-financial-modeler` · Thinking | 🎓 Coaches you | "How much would I net on my RSUs?" · "Does this mortgage make sense?" |
-| Improve at chess (700 → 1000+ Elo) | `chess-coach` · Thinking | 🎓 Coaches you | "Why did I lose this game?" · "Teach me an opening" |
-| Practice Quebec French | `french-tutor` · Thinking | 🎓 Coaches you | "How do I say X in French?" · "Let's do some French practice" |
 | **Creative & design** | | | |
 | Apply a preset or custom theme to slides, docs, or pages | `theme-factory`† · Thinking | 🛠️ Makes it | "Theme this deck" · "Give this a different look" |
 | Branded diagrams and charts as HTML/SVG: architecture, flowcharts, sequence, Gantt, Sankey and more | `diagram-design`† · Thinking | 🛠️ Makes it | "Diagram this architecture" · "Make a flowchart of…" |
