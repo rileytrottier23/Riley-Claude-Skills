@@ -87,6 +87,7 @@ phrase in the last column and Claude loads the matching one.
 | Anti-slop for layouts that reflow phone to desktop | `antislop-layoutmobile`† · Coding | 🔍 Checks it | "Make this work on mobile" · "Fix the overflow" |
 | Contrast, keyboard, focus, and state accessibility | `antislop-human`† · Coding | 🔍 Checks it | "Check accessibility" · "Is this contrast OK?" |
 | Remove generic AI comments without touching code | `antislop-code`† · Coding | 🔍 Checks it | "Clean up the comments in this file" |
+| Rebuild a page 1:1 from a screenshot, live link or recording, or extract a measured design.md | `antislop-pixel`† · Coding | 🛠️ Makes it | "Rebuild this page from the screenshot" · "Extract the design system from this site" |
 | **Skills & setup** | | | |
 | Load your work role, projects, and preferences | `riley-context` · Account | ⚙️ Runs the setup | "Load my context" · *(fires on day-job topics)* |
 | Lay out replies to scan: answer first, task lists, tables, scorecards, diagrams | `visual-output` · Thinking | ⚙️ Runs the setup | *(fires on any reply with more than one part)* |
