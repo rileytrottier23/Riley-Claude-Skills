@@ -2,6 +2,9 @@
 
 Newest first.
 
+- 2026-12-28 — Weekly tidy. No mismatches or duplicates in the public repos. riley-coding-skills: `antislop`
+  re-synced to v4.1.10 and Anthropic `claude-api` to 719bc4d. 13 / 28 / 15 skills.
+
 - 2026-12-21 — Weekly tidy. Hub README counts riley-coding-skills as 28 and `SKILLS.md` gains a row for
   `antislop-pixel` (vendored 2026-12-18). No duplicates in the repos. riley-coding-skills: `antislop` re-synced
   to v4.1.4 and `windows-agent-shell` to 118c17b. 13 / 28 / 15 skills.
