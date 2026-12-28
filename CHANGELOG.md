@@ -2,6 +2,10 @@
 
 Newest first.
 
+- 2026-12-28 — Retired five skills that never loaded since usage logging began: `checker-agent`, `decision-partner`,
+  `decision-review`, `diagnose-broken-integration` and `practice-partner` (riley-thinking-skills). `SKILLS.md`, README count
+  and marketplace description updated. 13 / 28 / 10 skills.
+
 - 2026-12-28 — Weekly tidy. No mismatches or duplicates in the public repos. riley-coding-skills: `antislop`
   re-synced to v4.1.10 and Anthropic `claude-api` to 719bc4d. 13 / 28 / 15 skills.
 

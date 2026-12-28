@@ -4,14 +4,13 @@ Every skill across the hub and the three domain repos, plus the ones that live o
 account or a private repo. Pick a skill by what you're trying to do. You never have to name a skill: say something like the
 phrase in the last column and Claude loads the matching one.
 
-## Six kinds of skills
+## Five kinds of skills
 
 | Kind | What happens when it fires | Examples |
 |---|---|---|
 | 🛠️ **Makes it** | Produces the deliverable itself: a PRD, a deck, a report, a spec, an artifact | `prd-spec-writer`, `pol-probe`, `company-research`, `diagram-design` |
 | 🧭 **Guides it** | Walks you through a process step by step and drafts the pieces along the way | `discovery-process`, `roadmap-planning`, `writing-plans`, `test-driven-development` |
-| 🔍 **Checks it** | Reviews something that already exists and reports gaps, risks, or slop | `checker-agent`, `avoid-ai-writing`, `requesting-code-review`, `antislop` |
-| 🤔 **Questions you** | Asks you the hard questions instead of giving an answer | `decision-partner`, `decision-review`, `practice-partner` |
+| 🔍 **Checks it** | Reviews something that already exists and reports gaps, risks, or slop | `avoid-ai-writing`, `requesting-code-review`, `antislop` |
 | 🎓 **Coaches you** | Teaches a skill over time and adapts to your level | `claude-academy-guide`, `claude-api` |
 | ⚙️ **Runs the setup** | Maintains the skills library, settings, routines, and memory | `publish-skill-to-github`, `backup-claude-setup`, `self-improve`, `riley-context` |
 
@@ -49,12 +48,7 @@ phrase in the last column and Claude loads the matching one.
 | Strip AI-isms from a draft | `avoid-ai-writing` · Thinking | 🔍 Checks it | "Make this sound less like AI" · "Audit this for AI tells" |
 | Remove generic AI patterns from headlines, CTAs, and copy | `antislop-copywriting`† · Coding | 🔍 Checks it | "Rewrite this landing copy" · "This headline sounds generic" |
 | **Review before shipping** | | | |
-| Second pass on any artifact for gaps, errors, and risk | `checker-agent` · Thinking | 🔍 Checks it | "Check this" · "Is this ready to send?" · "What could go wrong?" |
 | Add follow-up questions that help you verify an answer | `discernment-nudge`† · Thinking | 🔍 Checks it | *(fires on its own after substantive advice or drafts)* |
-| **Decisions & reflection** | | | |
-| Pressure-test a decision you're facing | `decision-partner` · Thinking | 🤔 Questions you | "Should I…?" · "I'm torn between…" · "Thinking about taking the offer" |
-| Look back at a past decision: reasoning vs. luck | `decision-review` · Thinking | 🤔 Questions you | "That didn't work out" · "Was that the right call?" · "Quarterly decision review" |
-| Turn "I want to get better at X" into a practice plan | `practice-partner` · Thinking | 🤔 Questions you | "I've plateaued at…" · "I want to get better at presenting" |
 | **Creative & design** | | | |
 | Apply a preset or custom theme to slides, docs, or pages | `theme-factory`† · Thinking | 🛠️ Makes it | "Theme this deck" · "Give this a different look" |
 | Branded diagrams and charts as HTML/SVG: architecture, flowcharts, sequence, Gantt, Sankey and more | `diagram-design`† · Thinking | 🛠️ Makes it | "Diagram this architecture" · "Make a flowchart of…" |
@@ -69,7 +63,6 @@ phrase in the last column and Claude loads the matching one.
 | Work in an isolated git worktree | `using-git-worktrees`† · Coding | 🧭 Guides it | "Start this on a separate branch" |
 | **Coding: debug, review & finish** | | | |
 | Find the root cause before proposing a fix | `systematic-debugging`† · Coding | 🧭 Guides it | "This test is failing" · "Why is this broken?" |
-| Figure out why an automation, sync, or token stopped working | `diagnose-broken-integration` · Thinking | 🧭 Guides it | "X stopped working" · "Why is the build failing?" · "Token expired" |
 | Ask for a code review before merging | `requesting-code-review`† · Coding | 🔍 Checks it | "Review my changes" · "Ready to merge?" |
 | Handle review feedback with verification, not blind agreement | `receiving-code-review`† · Coding | 🔍 Checks it | "Address these review comments" |
 | Prove work passes before claiming it's done | `verification-before-completion`† · Coding | 🔍 Checks it | *(fires before any "done" or "fixed" claim)* |
