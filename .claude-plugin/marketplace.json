@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Aggregator marketplace: installs every Riley skill from the three domain repos (pm, coding, thinking) in one place, plus the control-plane tooling that backs up routines and settings and captures cross-session learnings. Each domain plugin is sourced from its home repo.",
-    "version": "2.8.0"
+    "version": "2.9.0"
   },
   "plugins": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "name": "riley-thinking-skills",
-      "description": "Riley's own thinking and general skills: decision-partner, decision-review, practice-partner, a pre-ship quality checker, a broken-integration diagnostician, a reply-layout guide (visual-output), an AI-writing cleanup tuned to Riley's voice (avoid-ai-writing), and the skill-publishing tool.",
+      "description": "Riley's own general skills: a reply-layout guide (visual-output), an AI-writing cleanup tuned to Riley's voice (avoid-ai-writing), and the skill-publishing tool.",
       "source": { "source": "github", "repo": "rileytrottier23/riley-thinking-skills" },
       "strict": false,
       "skills": ["./mine/"]
